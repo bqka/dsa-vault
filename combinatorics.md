@@ -1,3 +1,4 @@
+https://codeforces.com/problemset/problem/2246/C
 # Pascal's Triangle
 
 ```cpp
@@ -16,8 +17,6 @@ for(int n = 0; n < 66; n++) {
 [Leetcode 3518](https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/)
 
 good question for learning kth permutation, how to handle factorial overflows in this case
-
-
 
 largest nCr is at (n, n/2), upto around 66 then long long overflows
 so not viable when n > 60
@@ -50,3 +49,16 @@ that's why every iteration, res remains an integer value
 another useful insight: 
 
 ![[Pasted image 20260819023247.png]]
+
+# Interleavings
+
+https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst
+
+suppose we have two arrays with lengths a, b
+no. of interleavings can be calculated by fixing an array of length (a + b) and choosing a positions for the first array, or b for the second array
+
+interleavings preserve relative order between the arrays, while combining them
+
+so formula becomes 
+
+$$^{a+b}C_{a} = \frac{(a+b)!}{a!b!} = \frac{(a+b)!}{a!(a+b-a)!}$$

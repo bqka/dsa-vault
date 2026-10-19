@@ -13,7 +13,7 @@ class SegmentTree {
 	public:
 	SegmentTree(vector<int>& arr){
 		n = arr.size();
-		build(arr, 0, 0, n-1);
+		build(arr, 1, 0, n-1);
 	}
 
 	// v is node

@@ -1,3 +1,8 @@
+it can be used for sum, xor, max, min
+but max, min do not support update as they're not invertible
+
+![[Pasted image 20260924040008.png]]
+
 range sum
 
 ```cpp
@@ -26,6 +31,19 @@ struct Fenwick {
         return query(r) - query(l-1);
     }
 };
+```
+
+## Coordinate Compression
+
+```cpp
+vector<int> a; // original vector
+
+vector<int> vals = a;
+sort(vals.begin(), vals.end());
+erase(unique(vals.begin(), vals.end()), vals.end());
+
+unordered_map<int, int> rank;
+for(int i = 0; i < vals.size(); i++) rank[vals[i]] = i+1;
 ```
 
 # Reverse Coordinate Trick (Suffix → Prefix Query)

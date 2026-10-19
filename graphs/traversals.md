@@ -68,7 +68,6 @@ vector<int> postorderTraversal(TreeNode* root) {
     return res;
 }
 ```
-	
 
 Reverse Trick
 

@@ -1,5 +1,5 @@
 ```cpp
-class TrieNode{
+class Trie {
 	struct Node {
 		int next[26];
 		bool end;
